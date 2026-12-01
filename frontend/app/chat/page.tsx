@@ -14,7 +14,6 @@ type Message = { id: string; role: "user" | "assistant"; content: string; source
 type Conversation = { id: string; title: string };
 
 const API_BASE_URL = "/api/v1";
-
 const suggestions = [
   "What are the admission procedures?",
   "What courses are offered?",
