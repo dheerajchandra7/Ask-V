@@ -14,3 +14,4 @@ python-dotenv>=1.0,<2
 pydantic-settings>=2.6,<3
 pytest>=8.3,<9
 pytest-asyncio>=0.24,<1
+BACKEND_URL=http://localhost:8000
